@@ -1,0 +1,1 @@
+export interface Envio {id?:number; codigo:string; remitente:string; destinatario:string; documento:string; telefono:string; peso:number; tipoServicio:string; departamento:string; provincia:string; distrito:string; direccion:string; estadoEnvio:string; fechaRegistro?:string; activo:boolean;}
