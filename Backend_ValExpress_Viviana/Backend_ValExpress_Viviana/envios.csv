@@ -1,0 +1,11 @@
+codigo,remitente,destinatario,documento,telefono,peso,tipoServicio,departamento,provincia,distrito,direccion,estadoEnvio
+VE0011,Remitente 11,Destinatario 11,10000011,987654011,11.5,Normal,Lima,Cañete,Imperial,Av. Principal 11,Pendiente
+VE0012,Remitente 12,Destinatario 12,10000012,987654012,12.5,Normal,Lima,Cañete,Imperial,Av. Principal 12,Pendiente
+VE0013,Remitente 13,Destinatario 13,10000013,987654013,13.5,Normal,Lima,Cañete,Imperial,Av. Principal 13,Pendiente
+VE0014,Remitente 14,Destinatario 14,10000014,987654014,14.5,Normal,Lima,Cañete,Imperial,Av. Principal 14,Pendiente
+VE0015,Remitente 15,Destinatario 15,10000015,987654015,15.5,Normal,Lima,Cañete,Imperial,Av. Principal 15,Pendiente
+VE0016,Remitente 16,Destinatario 16,10000016,987654016,16.5,Normal,Lima,Cañete,Imperial,Av. Principal 16,Pendiente
+VE0017,Remitente 17,Destinatario 17,10000017,987654017,17.5,Normal,Lima,Cañete,Imperial,Av. Principal 17,Pendiente
+VE0018,Remitente 18,Destinatario 18,10000018,987654018,18.5,Normal,Lima,Cañete,Imperial,Av. Principal 18,Pendiente
+VE0019,Remitente 19,Destinatario 19,10000019,987654019,19.5,Normal,Lima,Cañete,Imperial,Av. Principal 19,Pendiente
+VE0020,Remitente 20,Destinatario 20,10000020,987654020,20.5,Normal,Lima,Cañete,Imperial,Av. Principal 20,Pendiente

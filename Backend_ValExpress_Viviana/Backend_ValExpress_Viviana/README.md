@@ -1,0 +1,1 @@
+ValExpress — práctica posterior. JDK 25 y Maven. Ejecutar sql/db.sql en SSMS. En CMD: set DB_PASSWORD=TU_CLAVE y mvn spring-boot:run. Swagger: http://localhost:8080/swagger-ui/index.html. Modelo: envio (registro principal), seguimiento (historial SQL). El historial no se actualiza automáticamente desde la API. CSV contiene 10 registros adicionales. No probado en ejecución.
